@@ -1,0 +1,10 @@
+#!/bin/sh
+# Example only. Nothing installs this file.
+# 範例，不會被自動安裝。
+#
+# Enable a Monday 08:00 Asia/Taipei run by copying a line into crontab
+# (the machine's clock should be Asia/Taipei, or convert the hour):
+#
+# 0 8 * * 1 cd /path/to/this/repo && . .venv/bin/activate && set -a && . ./.env && set +a && python -m ai_x_heat run
+#
+# .env holds X_BEARER_TOKEN and is not committed. See .env.example.
