@@ -1,0 +1,76 @@
+# EXAMPLE DATA. Invented numbers for the skeleton. Not measured from X.
+# 範例資料，不是從 X 量到的數字。
+
+example_data: true
+source: fixture
+disclaimer: "EXAMPLE DATA. Invented numbers for the skeleton. Not measured from X."
+fetched_at: "2026-12-01T13:00:00Z"
+window:
+  timezone: Asia/Taipei
+  start: "2026-11-24T21:00:00+08:00"
+  end: "2026-12-01T21:00:00+08:00"
+
+users:
+  - {id: "example-user-elonmusk", username: "elonmusk", name: "Elon Musk", followers_count: 230000000}
+  - {id: "example-user-sama", username: "sama", name: "Sam Altman", followers_count: 4300000}
+  - {id: "example-user-karpathy", username: "karpathy", name: "Andrej Karpathy", followers_count: 1900000}
+  - {id: "example-user-ylecun", username: "ylecun", name: "Yann LeCun", followers_count: 980000}
+  - {id: "example-user-demishassabis", username: "demishassabis", name: "Demis Hassabis", followers_count: 860000}
+  - {id: "example-user-DarioAmodei", username: "DarioAmodei", name: "Dario Amodei", followers_count: 740000}
+  - {id: "example-user-gdb", username: "gdb", name: "Greg Brockman", followers_count: 910000}
+  - {id: "example-user-AndrewYNg", username: "AndrewYNg", name: "Andrew Ng", followers_count: 2600000}
+  - {id: "example-user-drfeifei", username: "drfeifei", name: "Fei-Fei Li", followers_count: 640000}
+  - {id: "example-user-sundarpichai", username: "sundarpichai", name: "Sundar Pichai", followers_count: 5600000}
+  - {id: "example-user-satyanadella", username: "satyanadella", name: "Satya Nadella", followers_count: 3900000}
+  - {id: "example-user-mustafasuleyman", username: "mustafasuleyman", name: "Mustafa Suleyman", followers_count: 520000}
+  - {id: "example-user-emollick", username: "emollick", name: "Ethan Mollick", followers_count: 410000}
+  - {id: "example-user-swyx", username: "swyx", name: "Shawn Wang", followers_count: 250000}
+
+posts:
+  # Counted. Views sum to 156000000. Median 30000000. Mean 39000000.
+  - {id: "example-elon-1", author_username: "elonmusk", created_at: "2026-11-25T01:00:00Z", type: "original", text: "[example] The factory is the product, and the model is the factory.", views: 90000000, likes: 480000, reposts: 72000, replies: 110000, quotes: 24000}
+  - {id: "example-elon-2", author_username: "elonmusk", created_at: "2026-11-26T15:30:00Z", type: "original", text: "[example] Next car will ship with a better reasoner than most labs.", views: 42000000, likes: 190000, reposts: 28000, replies: 41000, quotes: 9000}
+  - {id: "example-elon-3", author_username: "elonmusk", created_at: "2026-11-28T08:10:00Z", type: "original", text: "[example] Post more, train more, argue later.", views: 18000000, likes: 76000, reposts: 11000, replies: 18000, quotes: 4000}
+  - {id: "example-elon-4", author_username: "elonmusk", created_at: "2026-11-29T12:00:00Z", type: "reply", text: "[example] The bottleneck is power, not papers.", views: 6000000, likes: 21000, reposts: 2400, replies: 8000, quotes: 900}
+  # Must be ignored: a repost, and a post from before this window.
+  - {id: "example-elon-repost", author_username: "elonmusk", created_at: "2026-11-27T03:00:00Z", type: "repost", text: "[example] This repost must not count.", views: 999999999, likes: 1, reposts: 1, replies: 1, quotes: 1}
+  - {id: "example-elon-old", author_username: "elonmusk", created_at: "2026-11-20T00:00:00Z", type: "original", text: "[example] This post is outside the window.", views: 111111111, likes: 1, reposts: 1, replies: 1, quotes: 1}
+
+  - {id: "example-sama-1", author_username: "sama", created_at: "2026-11-25T18:00:00Z", type: "original", text: "[example] We shipped a smaller model that is better at staying on the task.", views: 12000000, likes: 98000, reposts: 12000, replies: 14000, quotes: 4200}
+  - {id: "example-sama-2", author_username: "sama", created_at: "2026-11-27T16:20:00Z", type: "quote", text: "[example] Worth reading beside the release note.", views: 8000000, likes: 54000, reposts: 6000, replies: 9000, quotes: 2800}
+  - {id: "example-sama-3", author_username: "sama", created_at: "2026-11-30T02:40:00Z", type: "original", text: "[example] Compute is the schedule.", views: 6500000, likes: 41000, reposts: 4800, replies: 7000, quotes: 1900}
+
+  - {id: "example-karpathy-1", author_username: "karpathy", created_at: "2026-11-26T04:00:00Z", type: "original", text: "[example] A short note on letting the model write the evaluation too.", views: 5200000, likes: 86000, reposts: 14000, replies: 6200, quotes: 3100}
+  - {id: "example-karpathy-2", author_username: "karpathy", created_at: "2026-11-28T11:15:00Z", type: "original", text: "[example] Tokenizers still hide more bugs than papers admit.", views: 2700000, likes: 44000, reposts: 7200, replies: 4100, quotes: 1600}
+  - {id: "example-karpathy-3", author_username: "karpathy", created_at: "2026-11-29T20:00:00Z", type: "reply", text: "[example] Yes, start from the data, not the diagram.", views: 900000, likes: 12000, reposts: 1800, replies: 2600, quotes: 700}
+
+  - {id: "example-ylecun-1", author_username: "ylecun", created_at: "2026-11-25T09:00:00Z", type: "original", text: "[example] Autoregressive text is not a world model.", views: 1800000, likes: 15000, reposts: 2200, replies: 4800, quotes: 900}
+  - {id: "example-ylecun-2", author_username: "ylecun", created_at: "2026-11-27T13:40:00Z", type: "reply", text: "[example] Scale without a better objective is a bigger parrot.", views: 1400000, likes: 11000, reposts: 1600, replies: 3900, quotes: 600}
+
+  - {id: "example-demis-1", author_username: "demishassabis", created_at: "2026-11-26T10:00:00Z", type: "original", text: "[example] Science is where these systems should have to show their work.", views: 2600000, likes: 27000, reposts: 3400, replies: 2600, quotes: 1100}
+  - {id: "example-demis-2", author_username: "demishassabis", created_at: "2026-11-29T09:30:00Z", type: "original", text: "[example] A quiet week in the lab, on purpose.", views: 1500000, likes: 14000, reposts: 1800, replies: 1600, quotes: 700}
+
+  - {id: "example-dario-1", author_username: "DarioAmodei", created_at: "2026-11-25T22:00:00Z", type: "original", text: "[example] Responsible scaling is a schedule, not a slogan.", views: 1700000, likes: 19000, reposts: 2600, replies: 2100, quotes: 900}
+  - {id: "example-dario-2", author_username: "DarioAmodei", created_at: "2026-11-28T19:10:00Z", type: "quote", text: "[example] Adding the paper, not just the headline.", views: 900000, likes: 9800, reposts: 1400, replies: 1500, quotes: 600}
+
+  - {id: "example-gdb-1", author_username: "gdb", created_at: "2026-11-27T01:20:00Z", type: "original", text: "[example] The interface is part of the model.", views: 1800000, likes: 22000, reposts: 3000, replies: 2500, quotes: 900}
+
+  - {id: "example-feifei-1", author_username: "drfeifei", created_at: "2026-11-26T17:45:00Z", type: "original", text: "[example] Spatial intelligence is still mostly unmeasured.", views: 980000, likes: 12000, reposts: 1600, replies: 1400, quotes: 450}
+  - {id: "example-feifei-2", author_username: "drfeifei", created_at: "2026-11-30T06:00:00Z", type: "original", text: "[example] Bring more of the world into the training signal.", views: 620000, likes: 7400, reposts: 900, replies: 800, quotes: 280}
+
+  - {id: "example-sundar-1", author_username: "sundarpichai", created_at: "2026-11-28T15:00:00Z", type: "original", text: "[example] Useful AI is the kind people return to on a Tuesday.", views: 6000000, likes: 35000, reposts: 4000, replies: 5200, quotes: 1300}
+
+  - {id: "example-satya-1", author_username: "satyanadella", created_at: "2026-11-25T14:30:00Z", type: "original", text: "[example] Copilots only matter when the work moves.", views: 3100000, likes: 16000, reposts: 1900, replies: 2400, quotes: 600}
+  - {id: "example-satya-2", author_username: "satyanadella", created_at: "2026-11-29T16:00:00Z", type: "original", text: "[example] Platforms win when others can build on them.", views: 2100000, likes: 11000, reposts: 1300, replies: 1800, quotes: 420}
+
+  - {id: "example-mustafa-1", author_username: "mustafasuleyman", created_at: "2026-11-26T12:10:00Z", type: "original", text: "[example] Containment is a product requirement.", views: 1200000, likes: 9800, reposts: 1200, replies: 1400, quotes: 400}
+  - {id: "example-mustafa-2", author_username: "mustafasuleyman", created_at: "2026-11-28T21:00:00Z", type: "reply", text: "[example] Agree that the default should be the safer tool.", views: 700000, likes: 5400, reposts: 700, replies: 1100, quotes: 280}
+
+  - {id: "example-emollick-1", author_username: "emollick", created_at: "2026-11-25T13:00:00Z", type: "original", text: "[example] Give the model the whole assignment, then grade the process.", views: 820000, likes: 16000, reposts: 2400, replies: 3100, quotes: 900}
+  - {id: "example-emollick-2", author_username: "emollick", created_at: "2026-11-26T13:00:00Z", type: "original", text: "[example] Classrooms are already running the experiment.", views: 640000, likes: 12000, reposts: 1800, replies: 2400, quotes: 700}
+  - {id: "example-emollick-3", author_username: "emollick", created_at: "2026-11-28T13:30:00Z", type: "quote", text: "[example] This is the practical version of that paper.", views: 510000, likes: 9800, reposts: 1400, replies: 1800, quotes: 520}
+  - {id: "example-emollick-4", author_username: "emollick", created_at: "2026-11-30T01:10:00Z", type: "reply", text: "[example] Try it on a real syllabus before theorizing.", views: 430000, likes: 7600, reposts: 1100, replies: 1500, quotes: 380}
+
+  - {id: "example-swyx-1", author_username: "swyx", created_at: "2026-11-25T23:40:00Z", type: "original", text: "[example] The tooling layer is where the new habits show up first.", views: 380000, likes: 5200, reposts: 800, replies: 900, quotes: 320}
+  - {id: "example-swyx-2", author_username: "swyx", created_at: "2026-11-27T07:20:00Z", type: "original", text: "[example] Write the eval before you write the prompt thread.", views: 290000, likes: 4100, reposts: 620, replies: 740, quotes: 260}
+  - {id: "example-swyx-3", author_username: "swyx", created_at: "2026-11-29T11:50:00Z", type: "quote", text: "[example] Saving this for the next Latent Space note.", views: 210000, likes: 2800, reposts: 410, replies: 520, quotes: 180}
