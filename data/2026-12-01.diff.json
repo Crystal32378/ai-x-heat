@@ -1,0 +1,682 @@
+{
+  "schema_version": 1,
+  "week_id": "2026-12-01",
+  "previous_week_id": "2026-11-24",
+  "example_data": true,
+  "accounts": [
+    {
+      "handle": "elonmusk",
+      "display_name": "Elon Musk",
+      "heat": {
+        "current": 80.21,
+        "previous": 80.02,
+        "delta": 0.19
+      },
+      "rank": {
+        "current": 1,
+        "previous": 1,
+        "delta": 0
+      },
+      "entered_cohort": false,
+      "left_cohort": false,
+      "metrics": {
+        "followers": {
+          "current": 230000000,
+          "previous": 228000000,
+          "delta": 2000000
+        },
+        "post_count": {
+          "current": 4,
+          "previous": 3,
+          "delta": 1
+        },
+        "total_views": {
+          "current": 156000000,
+          "previous": 95000000,
+          "delta": 61000000
+        },
+        "median_views": {
+          "current": 30000000,
+          "previous": 20000000,
+          "delta": 10000000
+        },
+        "total_engagement": {
+          "current": 1095300,
+          "previous": 574800,
+          "delta": 520500
+        },
+        "engagement_rate": {
+          "current": 0.007021,
+          "previous": 0.006051,
+          "delta": 0.00097
+        }
+      }
+    },
+    {
+      "handle": "sama",
+      "display_name": "Sam Altman",
+      "heat": {
+        "current": 55.18,
+        "previous": 50.53,
+        "delta": 4.65
+      },
+      "rank": {
+        "current": 2,
+        "previous": 3,
+        "delta": 1
+      },
+      "entered_cohort": false,
+      "left_cohort": false,
+      "metrics": {
+        "followers": {
+          "current": 4300000,
+          "previous": 4250000,
+          "delta": 50000
+        },
+        "post_count": {
+          "current": 3,
+          "previous": 2,
+          "delta": 1
+        },
+        "total_views": {
+          "current": 26500000,
+          "previous": 13000000,
+          "delta": 13500000
+        },
+        "median_views": {
+          "current": 8000000,
+          "previous": 6500000,
+          "delta": 1500000
+        },
+        "total_engagement": {
+          "current": 254700,
+          "previous": 105400,
+          "delta": 149300
+        },
+        "engagement_rate": {
+          "current": 0.009611,
+          "previous": 0.008108,
+          "delta": 0.001503
+        }
+      }
+    },
+    {
+      "handle": "karpathy",
+      "display_name": "Andrej Karpathy",
+      "heat": {
+        "current": 54.96,
+        "previous": 13.82,
+        "delta": 41.14
+      },
+      "rank": {
+        "current": 3,
+        "previous": 11,
+        "delta": 8
+      },
+      "entered_cohort": false,
+      "left_cohort": false,
+      "metrics": {
+        "followers": {
+          "current": 1900000,
+          "previous": 1880000,
+          "delta": 20000
+        },
+        "post_count": {
+          "current": 3,
+          "previous": 1,
+          "delta": 2
+        },
+        "total_views": {
+          "current": 8800000,
+          "previous": 800000,
+          "delta": 8000000
+        },
+        "median_views": {
+          "current": 2700000,
+          "previous": 800000,
+          "delta": 1900000
+        },
+        "total_engagement": {
+          "current": 183300,
+          "previous": 11300,
+          "delta": 172000
+        },
+        "engagement_rate": {
+          "current": 0.02083,
+          "previous": 0.014125,
+          "delta": 0.006705
+        }
+      }
+    },
+    {
+      "handle": "emollick",
+      "display_name": "Ethan Mollick",
+      "heat": {
+        "current": 40.45,
+        "previous": 63.5,
+        "delta": -23.05
+      },
+      "rank": {
+        "current": 4,
+        "previous": 2,
+        "delta": -2
+      },
+      "entered_cohort": false,
+      "left_cohort": false,
+      "metrics": {
+        "followers": {
+          "current": 410000,
+          "previous": 398000,
+          "delta": 12000
+        },
+        "post_count": {
+          "current": 4,
+          "previous": 5,
+          "delta": -1
+        },
+        "total_views": {
+          "current": 2400000,
+          "previous": 5180000,
+          "delta": -2780000
+        },
+        "median_views": {
+          "current": 575000,
+          "previous": 980000,
+          "delta": -405000
+        },
+        "total_engagement": {
+          "current": 63400,
+          "previous": 132000,
+          "delta": -68600
+        },
+        "engagement_rate": {
+          "current": 0.026417,
+          "previous": 0.025483,
+          "delta": 0.000934
+        }
+      }
+    },
+    {
+      "handle": "demishassabis",
+      "display_name": "Demis Hassabis",
+      "heat": {
+        "current": 28.76,
+        "previous": 24.71,
+        "delta": 4.05
+      },
+      "rank": {
+        "current": 5,
+        "previous": 9,
+        "delta": 4
+      },
+      "entered_cohort": false,
+      "left_cohort": false,
+      "metrics": {
+        "followers": {
+          "current": 860000,
+          "previous": 850000,
+          "delta": 10000
+        },
+        "post_count": {
+          "current": 2,
+          "previous": 1,
+          "delta": 1
+        },
+        "total_views": {
+          "current": 4100000,
+          "previous": 2000000,
+          "delta": 2100000
+        },
+        "median_views": {
+          "current": 2050000,
+          "previous": 2000000,
+          "delta": 50000
+        },
+        "total_engagement": {
+          "current": 52200,
+          "previous": 22700,
+          "delta": 29500
+        },
+        "engagement_rate": {
+          "current": 0.012732,
+          "previous": 0.01135,
+          "delta": 0.001382
+        }
+      }
+    },
+    {
+      "handle": "sundarpichai",
+      "display_name": "Sundar Pichai",
+      "heat": {
+        "current": 25.13,
+        "previous": 29.52,
+        "delta": -4.39
+      },
+      "rank": {
+        "current": 6,
+        "previous": 7,
+        "delta": 1
+      },
+      "entered_cohort": false,
+      "left_cohort": false,
+      "metrics": {
+        "followers": {
+          "current": 5600000,
+          "previous": 5550000,
+          "delta": 50000
+        },
+        "post_count": {
+          "current": 1,
+          "previous": 1,
+          "delta": 0
+        },
+        "total_views": {
+          "current": 6000000,
+          "previous": 4500000,
+          "delta": 1500000
+        },
+        "median_views": {
+          "current": 6000000,
+          "previous": 4500000,
+          "delta": 1500000
+        },
+        "total_engagement": {
+          "current": 45500,
+          "previous": 31300,
+          "delta": 14200
+        },
+        "engagement_rate": {
+          "current": 0.007583,
+          "previous": 0.006956,
+          "delta": 0.000627
+        }
+      }
+    },
+    {
+      "handle": "DarioAmodei",
+      "display_name": "Dario Amodei",
+      "heat": {
+        "current": 24.06,
+        "previous": 29.39,
+        "delta": -5.33
+      },
+      "rank": {
+        "current": 7,
+        "previous": 8,
+        "delta": 1
+      },
+      "entered_cohort": false,
+      "left_cohort": false,
+      "metrics": {
+        "followers": {
+          "current": 740000,
+          "previous": 730000,
+          "delta": 10000
+        },
+        "post_count": {
+          "current": 2,
+          "previous": 2,
+          "delta": 0
+        },
+        "total_views": {
+          "current": 2600000,
+          "previous": 2600000,
+          "delta": 0
+        },
+        "median_views": {
+          "current": 1300000,
+          "previous": 1300000,
+          "delta": 0
+        },
+        "total_engagement": {
+          "current": 37900,
+          "previous": 29700,
+          "delta": 8200
+        },
+        "engagement_rate": {
+          "current": 0.014577,
+          "previous": 0.011423,
+          "delta": 0.003154
+        }
+      }
+    },
+    {
+      "handle": "ylecun",
+      "display_name": "Yann LeCun",
+      "heat": {
+        "current": 24.06,
+        "previous": 40.86,
+        "delta": -16.8
+      },
+      "rank": {
+        "current": 7,
+        "previous": 4,
+        "delta": -3
+      },
+      "entered_cohort": false,
+      "left_cohort": false,
+      "metrics": {
+        "followers": {
+          "current": 980000,
+          "previous": 975000,
+          "delta": 5000
+        },
+        "post_count": {
+          "current": 2,
+          "previous": 3,
+          "delta": -1
+        },
+        "total_views": {
+          "current": 3200000,
+          "previous": 4900000,
+          "delta": -1700000
+        },
+        "median_views": {
+          "current": 1600000,
+          "previous": 1600000,
+          "delta": 0
+        },
+        "total_engagement": {
+          "current": 40000,
+          "previous": 57300,
+          "delta": -17300
+        },
+        "engagement_rate": {
+          "current": 0.0125,
+          "previous": 0.011694,
+          "delta": 0.000806
+        }
+      }
+    },
+    {
+      "handle": "satyanadella",
+      "display_name": "Satya Nadella",
+      "heat": {
+        "current": 20.84,
+        "previous": 18.99,
+        "delta": 1.85
+      },
+      "rank": {
+        "current": 9,
+        "previous": 10,
+        "delta": 1
+      },
+      "entered_cohort": false,
+      "left_cohort": false,
+      "metrics": {
+        "followers": {
+          "current": 3900000,
+          "previous": 3880000,
+          "delta": 20000
+        },
+        "post_count": {
+          "current": 2,
+          "previous": 1,
+          "delta": 1
+        },
+        "total_views": {
+          "current": 5200000,
+          "previous": 2800000,
+          "delta": 2400000
+        },
+        "median_views": {
+          "current": 2600000,
+          "previous": 2800000,
+          "delta": -200000
+        },
+        "total_engagement": {
+          "current": 35420,
+          "previous": 16900,
+          "delta": 18520
+        },
+        "engagement_rate": {
+          "current": 0.006812,
+          "previous": 0.006036,
+          "delta": 0.000776
+        }
+      }
+    },
+    {
+      "handle": "gdb",
+      "display_name": "Greg Brockman",
+      "heat": {
+        "current": 19.68,
+        "previous": 38.12,
+        "delta": -18.44
+      },
+      "rank": {
+        "current": 10,
+        "previous": 5,
+        "delta": -5
+      },
+      "entered_cohort": false,
+      "left_cohort": false,
+      "metrics": {
+        "followers": {
+          "current": 910000,
+          "previous": 900000,
+          "delta": 10000
+        },
+        "post_count": {
+          "current": 1,
+          "previous": 2,
+          "delta": -1
+        },
+        "total_views": {
+          "current": 1800000,
+          "previous": 3700000,
+          "delta": -1900000
+        },
+        "median_views": {
+          "current": 1800000,
+          "previous": 1850000,
+          "delta": -50000
+        },
+        "total_engagement": {
+          "current": 28400,
+          "previous": 47600,
+          "delta": -19200
+        },
+        "engagement_rate": {
+          "current": 0.015778,
+          "previous": 0.012865,
+          "delta": 0.002913
+        }
+      }
+    },
+    {
+      "handle": "drfeifei",
+      "display_name": "Fei-Fei Li",
+      "heat": {
+        "current": 17.22,
+        "previous": 11.66,
+        "delta": 5.56
+      },
+      "rank": {
+        "current": 11,
+        "previous": 13,
+        "delta": 2
+      },
+      "entered_cohort": false,
+      "left_cohort": false,
+      "metrics": {
+        "followers": {
+          "current": 640000,
+          "previous": 635000,
+          "delta": 5000
+        },
+        "post_count": {
+          "current": 2,
+          "previous": 1,
+          "delta": 1
+        },
+        "total_views": {
+          "current": 1600000,
+          "previous": 700000,
+          "delta": 900000
+        },
+        "median_views": {
+          "current": 800000,
+          "previous": 700000,
+          "delta": 100000
+        },
+        "total_engagement": {
+          "current": 24830,
+          "previous": 9950,
+          "delta": 14880
+        },
+        "engagement_rate": {
+          "current": 0.015519,
+          "previous": 0.014214,
+          "delta": 0.001305
+        }
+      }
+    },
+    {
+      "handle": "swyx",
+      "display_name": "Shawn Wang",
+      "heat": {
+        "current": 12.58,
+        "previous": 12.68,
+        "delta": -0.1
+      },
+      "rank": {
+        "current": 12,
+        "previous": 12,
+        "delta": 0
+      },
+      "entered_cohort": false,
+      "left_cohort": false,
+      "metrics": {
+        "followers": {
+          "current": 250000,
+          "previous": 248000,
+          "delta": 2000
+        },
+        "post_count": {
+          "current": 3,
+          "previous": 2,
+          "delta": 1
+        },
+        "total_views": {
+          "current": 880000,
+          "previous": 520000,
+          "delta": 360000
+        },
+        "median_views": {
+          "current": 290000,
+          "previous": 260000,
+          "delta": 30000
+        },
+        "total_engagement": {
+          "current": 16850,
+          "previous": 9360,
+          "delta": 7490
+        },
+        "engagement_rate": {
+          "current": 0.019148,
+          "previous": 0.018,
+          "delta": 0.001148
+        }
+      }
+    },
+    {
+      "handle": "mustafasuleyman",
+      "display_name": "Mustafa Suleyman",
+      "heat": {
+        "current": 11.66,
+        "previous": 8.07,
+        "delta": 3.59
+      },
+      "rank": {
+        "current": 13,
+        "previous": 14,
+        "delta": 1
+      },
+      "entered_cohort": false,
+      "left_cohort": false,
+      "metrics": {
+        "followers": {
+          "current": 520000,
+          "previous": 515000,
+          "delta": 5000
+        },
+        "post_count": {
+          "current": 2,
+          "previous": 1,
+          "delta": 1
+        },
+        "total_views": {
+          "current": 1900000,
+          "previous": 1000000,
+          "delta": 900000
+        },
+        "median_views": {
+          "current": 950000,
+          "previous": 1000000,
+          "delta": -50000
+        },
+        "total_engagement": {
+          "current": 20280,
+          "previous": 9000,
+          "delta": 11280
+        },
+        "engagement_rate": {
+          "current": 0.010674,
+          "previous": 0.009,
+          "delta": 0.001674
+        }
+      }
+    },
+    {
+      "handle": "AndrewYNg",
+      "display_name": "Andrew Ng",
+      "heat": {
+        "current": null,
+        "previous": 34.33,
+        "delta": null
+      },
+      "rank": {
+        "current": null,
+        "previous": 6,
+        "delta": null
+      },
+      "entered_cohort": false,
+      "left_cohort": true,
+      "metrics": {
+        "followers": {
+          "current": 2600000,
+          "previous": 2590000,
+          "delta": 10000
+        },
+        "post_count": {
+          "current": 0,
+          "previous": 2,
+          "delta": -2
+        },
+        "total_views": {
+          "current": 0,
+          "previous": 2700000,
+          "delta": -2700000
+        },
+        "median_views": {
+          "current": null,
+          "previous": 1350000,
+          "delta": null
+        },
+        "total_engagement": {
+          "current": 0,
+          "previous": 37300,
+          "delta": -37300
+        },
+        "engagement_rate": {
+          "current": null,
+          "previous": 0.013815,
+          "delta": null
+        }
+      }
+    }
+  ],
+  "entered": [],
+  "exited": []
+}
