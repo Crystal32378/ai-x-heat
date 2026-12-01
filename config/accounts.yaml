@@ -1,0 +1,62 @@
+# 追蹤名單。改人只改這個檔，不用改程式。
+# handle 是 X 的 username，大小寫照帳號本身。
+# display_name 維持英文名。group 必須是下面 groups 的鍵。
+
+timezone: Asia/Taipei
+window_days: 7
+
+groups:
+  lab:
+    label_zh: 實驗室
+  research:
+    label_zh: 研究
+  industry:
+    label_zh: 產業
+  education:
+    label_zh: 教育
+  community:
+    label_zh: 社群
+
+accounts:
+  - handle: elonmusk
+    display_name: Elon Musk
+    group: industry
+  - handle: sama
+    display_name: Sam Altman
+    group: lab
+  - handle: karpathy
+    display_name: Andrej Karpathy
+    group: research
+  - handle: ylecun
+    display_name: Yann LeCun
+    group: research
+  - handle: demishassabis
+    display_name: Demis Hassabis
+    group: lab
+  - handle: DarioAmodei
+    display_name: Dario Amodei
+    group: lab
+  - handle: gdb
+    display_name: Greg Brockman
+    group: lab
+  - handle: AndrewYNg
+    display_name: Andrew Ng
+    group: education
+  - handle: drfeifei
+    display_name: Fei-Fei Li
+    group: research
+  - handle: sundarpichai
+    display_name: Sundar Pichai
+    group: industry
+  - handle: satyanadella
+    display_name: Satya Nadella
+    group: industry
+  - handle: mustafasuleyman
+    display_name: Mustafa Suleyman
+    group: lab
+  - handle: emollick
+    display_name: Ethan Mollick
+    group: education
+  - handle: swyx
+    display_name: Shawn Wang
+    group: community
