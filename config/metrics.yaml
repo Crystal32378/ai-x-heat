@@ -1,0 +1,230 @@
+# 指標與熱度權重。
+# 加一個「既有聚合就能算」的指標：在 metrics 加一筆，報表的完整指標表會自己多一欄。
+# 想放進每人摘要，把 highlight 設成 true。
+# 聚合不夠用時，見 src/ai_x_heat/plugins.py，註冊新的 agg，再在這裡用它的名字。
+
+# 計入的貼文類型。轉發（repost）排除，即使 API 還是把它送回來。
+post_types:
+  count: [original, quote, reply]
+  exclude: [repost]
+
+# 代表貼文：先比 rank_by，再依序用 tie_break。
+# views / likes / reposts / replies / quotes 是單則貼文的數字。
+# engagement 是那一則的喜歡 + 轉發 + 回覆 + 引用。id 用來讓排序穩定。
+top_post:
+  rank_by: views
+  tie_break: [engagement, likes, id]
+
+# 週對週比較要列出的指標。熱度與名次永遠會比，不用寫在這裡。
+diff_fields:
+  - followers
+  - post_count
+  - total_views
+  - median_views
+  - total_engagement
+  - engagement_rate
+
+heat:
+  scale: 100
+  # 權重加總必須是 1。只在「本週有計入貼文」且 log 分量都有數字的人之間正規化。
+  components:
+    - id: log_total_views
+      source: total_views
+      transform: log
+      weight: 0.40
+    - id: log_total_engagement
+      source: total_engagement
+      transform: log
+      weight: 0.40
+    - id: engagement_rate
+      source: engagement_rate
+      transform: identity
+      weight: 0.20
+
+# 內建 agg：
+#   user_field  讀帳號上的欄位（field）
+#   count       計入的貼文則數
+#   count_type  某一種類型的則數（field: original | quote | reply）
+#   sum         單欄加總（field）
+#   mean        單欄平均；沒有貼文時是空值
+#   median      單欄中位數（偶數則取中間兩則的平均）；沒有貼文時是空值
+#   sum_fields  多欄先相加再跨貼文加總（fields）
+#   ratio       分子各欄加總 / 分母欄加總；分母是 0 或空值時，結果是空值
+metrics:
+  - id: followers
+    label_zh: 追蹤數
+    label_en: Followers
+    format: integer
+    agg: user_field
+    field: followers_count
+
+  - id: post_count
+    label_zh: 發文數
+    label_en: Posts
+    format: integer
+    agg: count
+    highlight: true
+
+  - id: original_count
+    label_zh: 原創
+    label_en: Originals
+    format: integer
+    agg: count_type
+    field: original
+
+  - id: quote_count
+    label_zh: 引用
+    label_en: Quotes posted
+    format: integer
+    agg: count_type
+    field: quote
+
+  - id: reply_count
+    label_zh: 回覆
+    label_en: Replies
+    format: integer
+    agg: count_type
+    field: reply
+
+  - id: total_views
+    label_zh: 總瀏覽
+    label_en: Views
+    format: integer
+    agg: sum
+    field: views
+    highlight: true
+
+  - id: avg_views
+    label_zh: 平均瀏覽
+    label_en: Avg views
+    format: integer
+    agg: mean
+    field: views
+
+  - id: median_views
+    label_zh: 中位瀏覽
+    label_en: Median views
+    format: integer
+    agg: median
+    field: views
+    highlight: true
+
+  - id: total_likes
+    label_zh: 總喜歡
+    label_en: Likes
+    format: integer
+    agg: sum
+    field: likes
+
+  - id: avg_likes
+    label_zh: 平均喜歡
+    label_en: Avg likes
+    format: integer
+    agg: mean
+    field: likes
+
+  - id: median_likes
+    label_zh: 中位喜歡
+    label_en: Median likes
+    format: integer
+    agg: median
+    field: likes
+
+  - id: total_reposts
+    label_zh: 總轉發
+    label_en: Reposts
+    format: integer
+    agg: sum
+    field: reposts
+
+  - id: avg_reposts
+    label_zh: 平均轉發
+    label_en: Avg reposts
+    format: integer
+    agg: mean
+    field: reposts
+
+  - id: median_reposts
+    label_zh: 中位轉發
+    label_en: Median reposts
+    format: integer
+    agg: median
+    field: reposts
+
+  - id: total_replies
+    label_zh: 總回覆
+    label_en: Replies received
+    format: integer
+    agg: sum
+    field: replies
+
+  - id: avg_replies
+    label_zh: 平均回覆
+    label_en: Avg replies
+    format: integer
+    agg: mean
+    field: replies
+
+  - id: median_replies
+    label_zh: 中位回覆
+    label_en: Median replies
+    format: integer
+    agg: median
+    field: replies
+
+  - id: total_quotes
+    label_zh: 總引用
+    label_en: Quote posts
+    format: integer
+    agg: sum
+    field: quotes
+
+  - id: avg_quotes
+    label_zh: 平均引用
+    label_en: Avg quotes
+    format: integer
+    agg: mean
+    field: quotes
+
+  - id: median_quotes
+    label_zh: 中位引用
+    label_en: Median quotes
+    format: integer
+    agg: median
+    field: quotes
+
+  - id: total_engagement
+    label_zh: 總互動
+    label_en: Engagement
+    format: integer
+    agg: sum_fields
+    fields: [likes, reposts, replies, quotes]
+    highlight: true
+
+  - id: engagement_rate
+    label_zh: 互動率
+    label_en: Engagement rate
+    format: percent
+    agg: ratio
+    numerator: [likes, reposts, replies, quotes]
+    denominator: views
+    highlight: true
+
+# 這裡列出的模組會在計算前被 import。模組裡用 @register_agg 註冊的名字，
+# 就可以寫進上面的 agg。預設是空的。
+plugins: []
+
+fetch:
+  page_size: 100
+  max_pages: 10
+  # X API 的 end_time 必須比請求時間早約 10 秒。留 30 秒緩衝。
+  min_seconds_before_end: 30
+  max_rate_limit_wait_seconds: 960
+
+paths:
+  notes_dir: notes
+  data_dir: data
+  reports_dir: reports
+  raw_dir: raw
+  current_fixture: fixtures/example/raw_current.yaml
+  previous_fixture: fixtures/example/raw_previous.yaml
