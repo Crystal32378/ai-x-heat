@@ -1,0 +1,43 @@
+# Disabled by default.
+# To turn on a weekly run:
+# 1. Delete the job-level `if: false` below.
+# 2. Uncomment the schedule trigger.
+# 3. Add a repository secret named X_BEARER_TOKEN.
+# The job writes data/<week>.json and reports/. It does not push them.
+# Uncomment the commit step only if this repository should store live snapshots,
+# and switch permissions.contents to write.
+
+name: weekly-x-heat
+
+on:
+  workflow_dispatch:
+
+# on:
+#   workflow_dispatch:
+#   schedule:
+#     # Monday 00:00 UTC = Monday 08:00 Asia/Taipei
+#     - cron: "0 0 * * 1"
+
+permissions:
+  contents: read
+
+jobs:
+  heat:
+    if: false
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e .
+      - run: python -m ai_x_heat run
+        env:
+          X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
+      # - name: commit snapshot
+      #   run: |
+      #     git config user.name "heat-bot"
+      #     git config user.email "heat-bot@example.com"
+      #     git add data reports
+      #     git commit -m "Update weekly heat snapshot" || exit 0
+      #     git push
